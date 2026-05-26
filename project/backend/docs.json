@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Account Login",
+    "content": "Users can log in to their account using their registered email and password from the login page. If you forgot your password, click on 'Forgot Password' to reset it."
+  },
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password from Settings > Security. Click on 'Change Password', enter your current password, then enter and confirm your new password."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "Users can delete their account from Account Settings. Go to Settings > Account > Delete Account. This action is permanent and cannot be undone."
+  },
+  {
+    "title": "Billing and Payments",
+    "content": "Users can manage their billing information from Settings > Billing. You can update your payment method, view invoices, and change your subscription plan."
+  },
+  {
+    "title": "Contact Support",
+    "content": "Users can contact support via email at support@company.com or through the live chat available on the website from 9 AM to 6 PM Monday to Friday."
+  },
+  {
+    "title": "Profile Settings",
+    "content": "Users can update their profile information including name, email, and profile picture from Settings > Profile. Changes are saved automatically."
+  },
+  {
+    "title": "Subscription Plans",
+    "content": "We offer three plans: Free (basic features), Pro ($9.99/month with advanced features), and Enterprise (custom pricing with dedicated support)."
+  },
+  {
+    "title": "Data Export",
+    "content": "Users can export their data from Settings > Data > Export. Data is exported in CSV or JSON format and sent to your registered email within 24 hours."
+  },
+  {
+    "title": "Two Factor Authentication",
+    "content": "Enable two-factor authentication from Settings > Security > 2FA. You can use an authenticator app like Google Authenticator or receive SMS codes."
+  },
+  {
+    "title": "Notifications",
+    "content": "Manage your notification preferences from Settings > Notifications. You can enable or disable email notifications, push notifications, and SMS alerts."
+  }
+]
